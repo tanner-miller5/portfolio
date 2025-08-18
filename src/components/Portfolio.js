@@ -7,69 +7,69 @@ const Portfolio = () => {
   const projects = [
     {
       id: 1,
-      title: "E-Commerce Platform",
-      description: "A modern e-commerce platform built with React and Node.js, featuring user authentication, payment integration, and admin dashboard.",
+      title: "Putt Putt",
+      description: "A Putt-Putt built with React and Node.js.",
       category: "web",
       image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&h=400&fit=crop",
       video: "https://www.youtube.com/embed/dQw4w9WgXcQ",
-      demoLink: "https://example-ecommerce.com",
-      githubLink: "https://github.com/username/ecommerce-project",
-      technologies: ["React", "Node.js", "MongoDB", "Express"]
+      demoLink: "https://putt-putt-jkg99.ondigitalocean.app/",
+      githubLink: "https://github.com/tanner-miller5/putt-putt",
+      technologies: ["React", "Node.js", "Express"]
     },
     {
       id: 2,
-      title: "Task Management App",
-      description: "A collaborative task management application with real-time updates, drag-and-drop functionality, and team collaboration features.",
+      title: "P2P Roulette",
+      description: "A peer to peer roulette game built with React, Node.js, Express, Socket.io, and PostgreSQL.",
       category: "web",
       image: "https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=600&h=400&fit=crop",
       video: "https://www.youtube.com/embed/dQw4w9WgXcQ",
-      demoLink: "https://example-taskapp.com",
-      githubLink: "https://github.com/username/task-management",
-      technologies: ["React", "Firebase", "Material-UI", "Socket.io"]
+      demoLink: "https://p2p-roulette-client-ajame.ondigitalocean.app/",
+      githubLink: "https://github.com/tanner-miller5/p2p-roulette",
+      technologies: ["React", "Node.js", "Express", "Socket.io", "PostgreSQL"]
     },
     {
       id: 3,
-      title: "Weather Dashboard",
-      description: "A beautiful weather dashboard with interactive maps, forecasts, and location-based weather data visualization.",
+      title: "Cylinder Connect 4",
+      description: "A variant of the classic Connect 4 game with a twist. The board is shaped like a cylinder and spins.",
       category: "web",
       image: "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?w=600&h=400&fit=crop",
       video: "https://www.youtube.com/embed/dQw4w9WgXcQ",
-      demoLink: "https://example-weather.com",
-      githubLink: "https://github.com/username/weather-dashboard",
-      technologies: ["JavaScript", "CSS3", "Weather API", "Chart.js"]
+      demoLink: "https://cylinder-connect-4-ceqvc.ondigitalocean.app/",
+      githubLink: "https://github.com/tanner-miller5/spin4",
+      technologies: ["React", "JavaScript", "CSS3"]
     },
     {
       id: 4,
-      title: "Mobile Fitness App",
-      description: "A cross-platform mobile fitness tracking app with workout plans, progress tracking, and social features.",
-      category: "mobile",
+      title: "Long-Term Memory Tester",
+      description: "A long-term memory test designed to enhance memory retention and improve cognitive skills.",
+      category: "web",
       image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&h=400&fit=crop",
       video: "https://www.youtube.com/embed/dQw4w9WgXcQ",
-      demoLink: "https://example-fitness.com",
-      githubLink: "https://github.com/username/fitness-app",
-      technologies: ["React Native", "Redux", "Firebase", "AsyncStorage"]
+      demoLink: "https://memory-tester-client-d9b84.ondigitalocean.app/",
+      githubLink: "https://github.com/tanner-miller5/memory-tester",
+      technologies: ["React Native", "Redux", "PostgreSQL"]
     },
     {
       id: 5,
-      title: "Portfolio Website",
+      title: "Nascar Betting App",
       description: "A responsive portfolio website showcasing creative design with smooth animations and modern UI patterns.",
       category: "design",
       image: "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=600&h=400&fit=crop",
       video: "https://www.youtube.com/embed/dQw4w9WgXcQ",
-      demoLink: "https://example-portfolio.com",
-      githubLink: "https://github.com/username/portfolio-site",
+      demoLink: "https://nascar-betting-client-okrk4.ondigitalocean.app/",
+      githubLink: "https://github.com/tanner-miller5/nascar-betting",
       technologies: ["HTML5", "CSS3", "JavaScript", "GSAP"]
     },
     {
       id: 6,
-      title: "Data Visualization Tool",
+      title: "Cylinder Chess",
       description: "An interactive data visualization tool for analyzing business metrics with customizable charts and real-time data.",
       category: "web",
       image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop",
       video: "https://www.youtube.com/embed/dQw4w9WgXcQ",
-      demoLink: "https://example-dataviz.com",
-      githubLink: "https://github.com/username/data-viz-tool",
-      technologies: ["D3.js", "React", "Python", "PostgreSQL"]
+      demoLink: "https://cylinder-snake-f9vrs.ondigitalocean.app/",
+      githubLink: "https://github.com/tanner-miller5/snake-chess",
+      technologies: ["React"]
     }
   ];
 
