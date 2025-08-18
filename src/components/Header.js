@@ -24,7 +24,7 @@ const Header = () => {
   };
 
   return (
-    <header className={`header ${scrolled ? 'scrolled' : ''}`}>
+    <header id={"header"} className={`header ${scrolled ? 'scrolled' : ''}`}>
       <div className="container">
         <div className="nav-wrapper">
           <div className="logo">
@@ -33,10 +33,9 @@ const Header = () => {
           
           <nav className={`nav ${menuOpen ? 'nav-open' : ''}`}>
             <ul>
-              <li><a href="#hero" onClick={() => scrollToSection('hero')}>Home</a></li>
-              <li><a href="#about" onClick={() => scrollToSection('about')}>About</a></li>
+              <li><a href="#hero" onClick={() => scrollToSection('portfolio')}>Home</a></li>
               <li><a href="#portfolio" onClick={() => scrollToSection('portfolio')}>Projects</a></li>
-              <li><a href="#contact" onClick={() => scrollToSection('contact')}>Contact</a></li>
+              <li><a href="#contact" onClick={() => scrollToSection('footer')}>Contact</a></li>
             </ul>
           </nav>
           

@@ -11,10 +11,7 @@ function App() {
   return (
     <div className="App">
       <Header />
-      <Hero />
-      <About />
       <Portfolio />
-      <Contact />
       <Footer />
     </div>
   );
