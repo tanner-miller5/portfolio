@@ -11,7 +11,7 @@ const Portfolio = () => {
       description: "A Putt-Putt built with React and Node.js.",
       category: "web",
       image: "puttputt.png",
-      video: "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      video: "putt-putt.mov",
       demoLink: "https://putt-putt-jkg99.ondigitalocean.app/",
       githubLink: "https://github.com/tanner-miller5/putt-putt",
       technologies: ["React", "Node.js", "Express"]
@@ -22,7 +22,7 @@ const Portfolio = () => {
       description: "A peer to peer roulette game built with React, Node.js, Express, Socket.io, and PostgreSQL.",
       category: "web",
       image: "p2p-roulette.png",
-      video: "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      video: "p2p-roulette.mov",
       demoLink: "https://p2p-roulette-client-ajame.ondigitalocean.app/",
       githubLink: "https://github.com/tanner-miller5/p2p-roulette",
       technologies: ["React", "Node.js", "Express", "Socket.io", "PostgreSQL"]
@@ -33,7 +33,7 @@ const Portfolio = () => {
       description: "A variant of the classic Connect 4 game with a twist. The board is shaped like a cylinder and spins.",
       category: "web",
       image: "spin4.png",
-      video: "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      video: "spin4.mov",
       demoLink: "https://cylinder-connect-4-ceqvc.ondigitalocean.app/",
       githubLink: "https://github.com/tanner-miller5/spin4",
       technologies: ["React", "JavaScript", "CSS3"]
@@ -44,7 +44,7 @@ const Portfolio = () => {
       description: "A long-term memory test designed to enhance memory retention and improve cognitive skills.",
       category: "web",
       image: "long-term-memory-tester.png",
-      video: "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      video: "memory-tester.mov",
       demoLink: "https://memory-tester-client-d9b84.ondigitalocean.app/",
       githubLink: "https://github.com/tanner-miller5/memory-tester",
       technologies: ["React Native", "Redux", "PostgreSQL"]
@@ -52,10 +52,10 @@ const Portfolio = () => {
     {
       id: 5,
       title: "Nascar Betting App",
-      description: "A responsive portfolio website showcasing creative design with smooth animations and modern UI patterns.",
+      description: "A Nascar Betting MVP Demo.",
       category: "design",
       image: "nascar-betting.png",
-      video: "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      video: "Nascar-betting.mov",
       demoLink: "https://nascar-betting-client-okrk4.ondigitalocean.app/",
       githubLink: "https://github.com/tanner-miller5/nascar-betting",
       technologies: ["HTML5", "CSS3", "JavaScript", "GSAP"]
@@ -63,12 +63,23 @@ const Portfolio = () => {
     {
       id: 6,
       title: "Cylinder Chess",
-      description: "An interactive data visualization tool for analyzing business metrics with customizable charts and real-time data.",
+      description: "A variant of the classic chess game.",
       category: "web",
       image: "cylinder-chess.png",
-      video: "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      video: "cylinderChessVariant.mov",
       demoLink: "https://cylinder-snake-f9vrs.ondigitalocean.app/",
       githubLink: "https://github.com/tanner-miller5/snake-chess",
+      technologies: ["React"]
+    },
+    {
+      id: 7,
+      title: "Snowboard Racer",
+      description: "A mobile application snowboard racing game.",
+      category: "mobile",
+      image: "snowboard-racer.png",
+      video: "snowboard-racer.mov",
+      demoLink: "",
+      githubLink: "https://github.com/tanner-miller5/snowboarding",
       technologies: ["React"]
     }
   ];

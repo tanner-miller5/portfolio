@@ -18,24 +18,12 @@ const Footer = () => {
               A passionate developer creating amazing digital experiences 
               with modern technologies and clean design.
             </p>
-            <div className="footer-social">
-              <a href="https://github.com/username" target="_blank" rel="noopener noreferrer">
-                GitHub
-              </a>
-              <a href="https://linkedin.com/in/username" target="_blank" rel="noopener noreferrer">
-                LinkedIn
-              </a>
-              <a href="https://twitter.com/username" target="_blank" rel="noopener noreferrer">
-                Twitter
-              </a>
-            </div>
           </div>
 
           <div className="footer-section">
             <h4>Quick Links</h4>
             <ul>
-              <li><a href="#hero" onClick={() => window.location.href = '#hero'}>Home</a></li>
-              <li><a href="#about" onClick={() => window.location.href = '#about'}>About</a></li>
+              <li><a href="#portfolio" onClick={() => window.location.href = '#hero'}>Home</a></li>
               <li><a href="#portfolio" onClick={() => window.location.href = '#portfolio'}>Projects</a></li>
               <li><a href="#contact" onClick={() => window.location.href = '#contact'}>Contact</a></li>
             </ul>
@@ -47,17 +35,19 @@ const Footer = () => {
               <li>Web Development</li>
               <li>Mobile Apps</li>
               <li>UI/UX Design</li>
-              <li>Consulting</li>
             </ul>
           </div>
 
           <div className="footer-section">
             <h4>Contact Info</h4>
-            <ul>
-              <li>hello@example.com</li>
-              <li>+1 (555) 123-4567</li>
-              <li>New York, NY</li>
-            </ul>
+            <div className="footer-social">
+              <a href="https://github.com/tanner-miller5" target="_blank" rel="noopener noreferrer">
+                  GitHub
+              </a>
+              <a href="https://www.linkedin.com/in/marcusmiller55/" target="_blank" rel="noopener noreferrer">
+                  LinkedIn
+              </a>
+            </div>
             <button className="back-to-top" onClick={scrollToTop}>
               ↑ Back to Top
             </button>
